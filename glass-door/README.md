@@ -6,6 +6,7 @@ Glass rabbet + four side profile app for the SCM machines. Talks to PanelMac thr
 ## Files
 - `version.txt` — what the in-app updater reads (line 1 = version, line 2 = zip URL)
 - `SCM-Glass-Door.zip` — the payload the updater downloads: `SCM Glass Door.exe`, `Supervisor.dll`, `GlassDoor.xxl`
+- `SCM-Glass-Door-install.zip` — first-time hand-install bundle: the three files above **plus `Updater.exe`** (for setting up a machine that doesn't have the app yet, or one running a build older than the updater)
 
 The app's source is kept privately in Dropbox (not here).
 
