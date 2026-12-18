@@ -4,11 +4,13 @@ Glass rabbet + four side profile app for the SCM machines. Talks to PanelMac thr
 `Supervisor.dll`, converts `.xxl` to `.pgm` with Winxiso, and loads the program on the table.
 
 ## Files
+- `src/GlassDoorApp.cs` — the app
+- `src/Updater.cs` — the tiny helper that swaps files after the app closes
 - `version.txt` — what the in-app updater reads (line 1 = version, line 2 = zip URL)
 - `SCM-Glass-Door.zip` — the payload the updater downloads: `SCM Glass Door.exe`, `Supervisor.dll`, `GlassDoor.xxl`
 - `SCM-Glass-Door-install.zip` — first-time hand-install bundle: the three files above **plus `Updater.exe`** (for setting up a machine that doesn't have the app yet, or one running a build older than the updater)
 
-The app's source is kept privately in Dropbox (not here).
+No passwords or machine config live here — only the app. The admin tab (updater + machine testing toggle) is revealed in the app by double-clicking the version number; that's an extra guard so an operator can't update mid-cycle by accident (updates are also blocked while connected to PanelMac).
 
 ## Publishing a new version
 No GitHub release needed — the zip lives in this folder and the updater pulls it by raw URL.
